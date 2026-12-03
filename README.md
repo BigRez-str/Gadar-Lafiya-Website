@@ -9,6 +9,10 @@ Official website of Gadar Lafiya Solutions, an organisation focused on using tec
 
 📧 **Contact:** info@gadar-lafiya-solutions.org
 
+## Website Preview
+
+![Gadar Lafiya Solutions Homepage](assets/images/homepage.jpg)
+
 ## About the Project
 
 This repository contains the source code for the official Gadar Lafiya Solutions website.
